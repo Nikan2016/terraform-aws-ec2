@@ -23,6 +23,6 @@ resource "aws_instance" "example" {
   }
 }
 resource "aws_eip" "lb" {
-  instance = aws_instance.web.id
+  instance = aws_instance.example.id
   domain   = "vpc"
 }
